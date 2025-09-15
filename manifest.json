@@ -1,0 +1,22 @@
+
+{
+  "name": "Radio Projeto Resgatando Vidas",
+  "short_name": "Radio Projeto Resgatando Vidas",
+  "description": "Juntos - Radio Projeto Resgatando Vidas en vivo",
+  "start_url": "./radio_projeto_resgatando_vidas_lazy_sin_botones_visibles_abajo.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0d47a1",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/yx17nQ9k/cover-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.postimg.cc/QNvvmn3C/cover-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
